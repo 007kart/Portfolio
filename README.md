@@ -8,7 +8,7 @@ Live site: https://007kart.github.io/Portfolio/
 
 - Work history and projects that match the current resume (`resume.pdf`).
 - An interactive diagram of how TrackoniQ gives each registered company its own database.
-- Real screenshots of the DeskFlow and TaskBoard projects (`img-*.webp`).
+- Real screenshots of the DeskFlow, TaskBoard and Invoice and Expense Manager projects (`img-*.webp`).
 - Plain HTML, CSS and JavaScript. No framework and no build step. Light theme only.
 
 ## Run it locally

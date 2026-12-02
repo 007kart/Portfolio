@@ -261,27 +261,33 @@
       </div>
     </article>
 
-    <article class="proj soon">
+    <article class="proj last" data-gallery>
       <div class="proj-copy">
         <h3>Invoice and Expense Manager</h3>
         <p class="sub">Multi-tenant SaaS</p>
         <ul class="plain">
-          <li>Each company gets its own workspace, with login and admin and accountant roles.</li>
-          <li>Invoice creation with PDF export, an expense approval workflow and a monthly report dashboard.</li>
+          <li>Each company gets its own workspace, with login and admin and accountant roles. Every query is scoped to the company, and other companies' records return not found.</li>
+          <li>Invoices with live totals, gap-free numbering, PDF export, an expense approval workflow and a monthly report dashboard.</li>
+          <li>Money stored as integers, database constraints, and Vitest unit, component and integration tests plus Playwright and GitHub Actions CI.</li>
         </ul>
-        <ul class="tags"><li>Next.js</li><li>JavaScript</li><li>PostgreSQL</li><li>Drizzle ORM</li></ul>
-        <p class="status-note">In progress. The repository will be published here when the build is done.</p>
+        <ul class="tags"><li>Next.js</li><li>JavaScript</li><li>PostgreSQL</li><li>Drizzle ORM</li><li>Vitest</li><li>Playwright</li></ul>
+        <p><a class="link" href="https://github.com/007kart/invoice-manager" rel="noopener">Source on GitHub</a></p>
       </div>
-      <div class="proj-media" aria-hidden="true">
-        <div class="frame sk">
-          <div class="bar"><i></i><i></i><i></i><span>In progress</span></div>
-          <div class="sk-body">
-            <div class="sk-row head"><b></b><b></b><b></b></div>
-            <div class="sk-row"><b></b><b></b><b></b></div>
-            <div class="sk-row"><b></b><b></b><b></b></div>
-            <div class="sk-row"><b></b><b></b><b></b></div>
-            <div class="sk-bars"><b style="--h:38%"></b><b style="--h:62%"></b><b style="--h:48%"></b><b style="--h:80%"></b><b style="--h:56%"></b></div>
+      <div class="proj-media">
+        <div class="frame tilt">
+          <div class="bar"><i></i><i></i><i></i><span>Ledgerly</span></div>
+          <div class="shots">
+            <img class="on" src="img-invoices-dashboard.webp" alt="Dashboard with revenue, expenses, net, a 12-month chart and money owed" width="1280" height="790" loading="lazy">
+            <img src="img-invoices-invoice.webp" alt="A sent invoice with line items, tax and a PDF download" width="1280" height="790" loading="lazy">
+            <img src="img-invoices-new.webp" alt="New invoice form with live totals" width="1280" height="790" loading="lazy">
+            <img src="img-invoices-expenses.webp" alt="Expenses waiting for an admin to approve or reject" width="1280" height="790" loading="lazy">
           </div>
+        </div>
+        <div class="thumbs" role="tablist" aria-label="Invoice and Expense Manager screens">
+          <button type="button" role="tab" aria-selected="true">Dashboard</button>
+          <button type="button" role="tab" aria-selected="false">Invoice</button>
+          <button type="button" role="tab" aria-selected="false">New invoice</button>
+          <button type="button" role="tab" aria-selected="false">Approvals</button>
         </div>
       </div>
     </article>

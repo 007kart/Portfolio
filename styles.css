@@ -203,15 +203,7 @@ body:not(.is-loading) .chip { animation: chipIn .8s var(--ease) both; }
 .thumbs button { font: 600 .92rem var(--text); color: var(--muted); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: .45rem 1rem; cursor: pointer; transition: all .25s var(--ease); }
 .thumbs button:hover { color: var(--ink); border-color: #b8c2d0; }
 .thumbs button[aria-selected="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
-.status-note { border-left: 4px solid var(--accent); padding: .2rem 0 .2rem .9rem; font-weight: 600; color: #2b3442; margin-top: 1.2rem; }
-.proj.soon { margin-bottom: 0; }
-.sk .sk-body { padding: 1.3rem; display: grid; gap: .8rem; background: #fff; aspect-ratio: 1280 / 790; align-content: start; }
-.sk-row { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: .8rem; }
-.sk-row b, .sk-bars b { display: block; height: 18px; border-radius: 8px; background: linear-gradient(100deg, #eef1f5 30%, #f9fafc 50%, #eef1f5 70%); background-size: 220% 100%; animation: shimmer 1.8s linear infinite; }
-.sk-row.head b { height: 12px; width: 60%; }
-.sk-bars { display: flex; align-items: flex-end; gap: .8rem; height: 130px; margin-top: .6rem; }
-.sk-bars b { flex: 1; height: var(--h); border-radius: 10px 10px 4px 4px; }
-@keyframes shimmer { to { background-position: -220% 0; } }
+.proj.last { margin-bottom: 0; }
 
 /* skills */
 .skills { padding: 2rem 0 7rem; }
